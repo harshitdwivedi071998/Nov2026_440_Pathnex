@@ -1,0 +1,20 @@
+// Day 01 
+
+- name: Instal Ngnix on pathnex server
+  hosts: all
+  become: yes
+  
+  tasks:
+    - name: Install Nginx
+	  yum:
+		name: install nginx
+		state: present
+		
+// Docker
+## Docker Installation and first container
+docker version
+docker run ubuntu "hello pathnex"
+
+#DockerFile
+FROM ubuntu 22.04
+CMD["","Hello Pathnex"]
